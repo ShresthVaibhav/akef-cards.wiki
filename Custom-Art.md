@@ -7,7 +7,10 @@ image = await cards.render(build, art=pillow_image)
 image = await cards.render(build, art="https://example.com/art.png", allow_remote=True)
 ```
 
-![custom art](https://raw.githubusercontent.com/ShresthVaibhav/akef-cards/main/docs/images/art_pigeonfight99_2.jpg)
+<table><tr>
+<td width="50%"><img src="https://raw.githubusercontent.com/ShresthVaibhav/akef-cards/main/docs/images/art_pigeonfight99_1.jpg"><p align="center">art by pigeonfight99</p></td>
+<td width="50%"><img src="https://raw.githubusercontent.com/ShresthVaibhav/akef-cards/main/docs/images/art_kisaragi_pana_2.jpg"><p align="center">art by kisaragi_pana</p></td>
+</tr></table>
 
 ## In a bot
 

@@ -1,6 +1,6 @@
 Give the operator card a gif or animated webp and the art moves, the rest of the card stays put.
 
-![animated](https://raw.githubusercontent.com/ShresthVaibhav/akef-cards/main/docs/images/animated_2.gif)
+<p align="center"><img src="https://raw.githubusercontent.com/ShresthVaibhav/akef-cards/main/docs/images/animated_2.gif" width="760" alt="animated card"></p>
 
 ## Quick way
 
